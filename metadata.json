@@ -1,0 +1,5 @@
+{
+  "name": "Golden Hour Emergency Routing System",
+  "description": "A modern, smart ambulance-to-hospital routing system designed for the critical 'golden hour' of emergency care.",
+  "requestFramePermissions": ["geolocation"]
+}
